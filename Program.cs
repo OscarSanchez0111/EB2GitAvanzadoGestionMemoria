@@ -18,6 +18,7 @@ class Program
     {
         int numeroOriginal = 10;
         int[] arregloNumeros = { 10, 20, 30 };
+        //decs
 
         Console.WriteLine("Valores antes de llamar a los métodos:");
         Console.WriteLine($"Número: {numeroOriginal}");
